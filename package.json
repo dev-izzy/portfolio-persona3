@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-menu",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main.jsx --bundle --jsx=automatic --loader:.mp3=dataurl --minify --outfile=js/portfolio.js",
+    "dev": "npm run build -- --servedir=. --watch"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^7.14.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
