@@ -2,7 +2,7 @@
   nome: "leonardo(izzy)",
   bio: "sou um desenvolvedor web apaixonado por criar experiências digitais envolventes e funcionais. Com habilidades em HTML, CSS, JavaScript e frameworks modernos, busco constantemente aprimorar minhas competências e explorar novas tecnologias para entregar soluções inovadoras.",
   github: "dev-izzy",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/leonardo-goncalves-70bb8736a/",
   email: "leonardogoncalvesdasilva1234@gmail.com",
   emailTrabalho: "leonardosilvaa20415@gmail.com",
   curriculoPDF: "",
