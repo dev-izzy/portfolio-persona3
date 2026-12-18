@@ -34,9 +34,9 @@ export default {
     meters: [{ label: "HP", value: 100 }, { label: "SP", value: 80 }],
     equippedSkills: tecnologias,
     specializations: [
-      { index: "01", title: "Interfaces", tag: "Web", stack: "React e CSS", summary: "Menus com navegação por mouse, teclado e toque." },
-      { index: "02", title: "Multimídia", tag: "UI", stack: "HTML e JavaScript", summary: "Entrada em vídeo, repetição contínua e lista de músicas local." },
-      { index: "03", title: "Hardware", tag: "UI", stack: "manutenção, solução de problemas", summary: "Entrada em vídeo, repetição contínua e lista de músicas local." },
+      { index: "01", title: "Interfaces", tag: "Web", stack: "React e CSS", summary: "cria interfaces modernas e responsivas." },
+      { index: "02", title: "Multimídia", tag: "UI", stack: "HTML e JavaScript", summary: "fazer uso de elementos de mídia para criar experiências envolventes." },
+      { index: "03", title: "Hardware", tag: "UI", stack: "manutenção, solução de problemas", summary: "Configuração e resolução de problemas relacionados ao hardware." },
 
     ],
   },

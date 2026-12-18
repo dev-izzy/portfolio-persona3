@@ -201,7 +201,9 @@ export default function AboutMe() {
                 <div className="p3-char-white-band">
                   <div className="p3-char-arcana-row">
                     <div className="p3-char-arcana">{profile.about.degree}</div>
-                    <span className="p3-char-status-pill">{profile.about.statusPill}</span>
+                    {profile.about.statusPill && (
+                      <span className="p3-char-status-pill">{profile.about.statusPill}</span>
+                    )}
                   </div>
                   <div className="p3-char-meta-grid">
                     <div className="p3-char-meta-item">

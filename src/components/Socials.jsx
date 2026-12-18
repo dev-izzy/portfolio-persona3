@@ -96,7 +96,13 @@ function getChannels(stats) {
 export default function Socials() {
   const [active, setActive] = useState(0);
   const [activeSlot, setActiveSlot] = useState(0);
-  const [copied, setCopied] = useState(false);
+  const [copied, setCopied] = useState(null);
+
+  useEffect(() => {
+    if (!copied) return;
+    const timer = setTimeout(() => setCopied(null), 2200);
+    return () => clearTimeout(timer);
+  }, [copied]);
   const [mounted, setMounted] = useState(false);
   const [githubStats, setGithubStats] = useState({ repos: "—", stars: "—" });
   const navigate = useNavigate();
@@ -129,10 +135,9 @@ export default function Socials() {
     if (slot?.copy) {
       try {
         await navigator.clipboard.writeText(slot.copy);
-        setCopied(true);
-        setTimeout(() => setCopied(false), 2200);
+        setCopied(slot);
       } catch {
-        setCopied(false);
+        setCopied(null);
       }
     } else if (slot?.url) {
       window.open(slot.url, "_blank", "noopener,noreferrer");
@@ -262,12 +267,12 @@ export default function Socials() {
                         <img className="eq-slot-icon" src={current.barIcon} decoding="async" alt="" />
                       </span>
                       <span className="eq-slot-label">{slot.label}</span>
-                      {slot.copy && copied ? (
+                      {slot.copy && slot.copy === copied?.copy ? (
                         <span className="eq-slot-copied">Copiado</span>
                       ) : (
                         <span className="eq-slot-url">{slot.shortUrl} ↗</span>
                       )}
-                      {slot.isNew && !(slot.copy && copied) && (
+                      {slot.isNew && !(slot.copy && slot.copy === copied?.copy) && (
                         <img className="eq-slot-new" src={newsign} decoding="async" alt="New" />
                       )}
                     </button>
@@ -280,11 +285,11 @@ export default function Socials() {
               <div className="eq-effect-top">
                 <span className="eq-effect-pill">Contato</span>
                 <span className="eq-effect-url-preview">
-                  {current.slots[safeSlot]?.url || current.handle}
+                  {current.slots[safeSlot]?.url || current.slots[safeSlot]?.copy || current.handle}
                 </span>
               </div>
               <div className="eq-effect-text">
-                {copied && current.id === "email" ? "Endereço copiado." : current.effect}
+                {copied && current.slots[safeSlot]?.copy === copied.copy ? "Endereço copiado." : current.effect}
               </div>
               {current.id === "email" && (
                 <div className="eq-contact-links" aria-label="Endereços de e-mail">
