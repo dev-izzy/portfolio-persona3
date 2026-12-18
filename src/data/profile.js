@@ -36,7 +36,7 @@ export default {
     specializations: [
       { index: "01", title: "Interfaces", tag: "Web", stack: "React e CSS", summary: "Menus com navegação por mouse, teclado e toque." },
       { index: "02", title: "Multimídia", tag: "UI", stack: "HTML e JavaScript", summary: "Entrada em vídeo, repetição contínua e lista de músicas local." },
-      { index: "02", title: "Hardware", tag: "UI", stack: "HTML e JavaScript", summary: "Entrada em vídeo, repetição contínua e lista de músicas local." },
+      { index: "03", title: "Hardware", tag: "UI", stack: "manutenção, solução de problemas", summary: "Entrada em vídeo, repetição contínua e lista de músicas local." },
 
     ],
   },
