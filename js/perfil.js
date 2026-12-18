@@ -15,7 +15,20 @@
       detail: "Curso técnico em Desenvolvimento de Sistemas pela ETEC de São Carlos.",
     },
   ],
-  certificados: [],
+  certificados: [
+    {
+      label: "Desenvolvimento de Sistemas",
+      meta: "ETEC de São Carlos",
+      headline: "Certificados da área",
+      detail: "Certificados relacionados ao curso técnico em Desenvolvimento de Sistemas.",
+    },
+    {
+      label: "Cursos da Alura",
+      meta: "Alura",
+      headline: "Certificados de cursos",
+      detail: "Certificados de cursos realizados pela plataforma Alura.",
+    },
+  ],
 
   musicas: [{ title: "Música de fundo", src: "audio/Músicadefundo.mp3" }],
   projetos: [
